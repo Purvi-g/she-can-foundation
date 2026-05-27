@@ -1,0 +1,624 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>She Can Foundation</title>
+
+  <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+  <!-- Navbar -->
+
+  <nav>
+
+    <h1>She Can Foundation</h1>
+
+    <ul>
+      <li><a href="#">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#impact">Impact</a></li>
+      <li><a href="#join">Join</a></li>
+    </ul>
+
+  </nav>
+
+  <!-- Hero Section -->
+
+  <section class="hero">
+
+    <div class="hero-text">
+
+      <h2>Empowering Women • Inspiring Change</h2>
+
+      <h1>She Can Foundation</h1>
+
+      <p>
+        We support women through education, leadership,
+        community programs, and opportunities that help
+        them grow confidently and achieve their dreams.
+      </p>
+
+      <div class="buttons">
+<button class="join-btn" onclick="openForm()">
+  Join Us
+</button>
+      <button class="volunteer-btn" onclick="openVolunteerForm()">
+  Volunteer Today
+</button>
+
+<div class="form-popup" id="VolunteerForm">
+
+  <div class="form-box">
+
+    <span class="close-btn" onclick="closeVolunteerForm()">
+      ✖
+    </span>
+
+    <h2>Volunteer Registration</h2>
+
+    <!-- Upcoming Volunteer Programs -->
+
+    <div class="program-list">
+
+      <h3>Upcoming Volunteer Programs</h3>
+
+      <div class="program-card">
+
+        <h4>Women Education Drive</h4>
+
+        <p><strong>Date:</strong> 15/07/2026</p>
+
+        <p><strong>Location:</strong> Bangalore</p>
+
+      </div>
+
+      <div class="program-card">
+
+        <h4>Food Distribution Program</h4>
+
+        <p><strong>Date:</strong> 22/07/2026</p>
+
+        <p><strong>Location:</strong> Mysore</p>
+
+      </div>
+
+      <div class="program-card">
+
+        <h4>Women Health Awareness Camp</h4>
+
+        <p><strong>Date:</strong> 30/07/2026</p>
+
+        <p><strong>Location:</strong> Chennai</p>
+
+      </div>
+
+    </div>
+
+    <!-- Volunteer Form -->
+
+    <form>
+
+      <input type="text"
+      placeholder="Volunteer Name"
+      required>
+
+      <input type="text"
+      placeholder="Volunteer Program Name"
+      required>
+
+      <input type="text"
+      placeholder="Program Date (DD/MM/YYYY)"
+      required>
+
+      <input type="tel"
+      placeholder="Volunteer Phone Number"
+      required>
+
+      <textarea
+      placeholder="Volunteer Program Address"
+      rows="4"
+      required></textarea>
+
+      <button type="submit"
+      class="submit-btn"
+      onclick="submitVolunteerForm()">
+
+        Register Volunteer
+
+      </button>
+
+    </form>
+
+  </div>
+
+</div>
+      </div>
+
+    </div>
+<!-- Join Form Popup -->
+
+<div class="form-popup" id="joinForm">
+
+  <div class="form-box">
+
+    <span class="close-btn" onclick="closeForm()">
+      ✖
+    </span>
+
+    <h2>Join She Can Foundation</h2>
+
+    <form>
+
+      <input type="text" placeholder="Enter Your Name" required>
+
+      <input type="tel" placeholder="Enter Mobile Number" required>
+
+      <input type="email" placeholder="Enter Email Address" required>
+
+      <textarea placeholder="Enter Your Address" rows="4" required></textarea>
+
+      <button type="submit" class="submit-btn">
+        Submit
+      </button>
+
+    </form>
+
+  </div>
+
+</div>
+    <div class="hero-image">
+
+      <img src="https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=375,h=372,fit=crop/Aq2NJ23MzBH2rx2j/copy-of-brown-simple-happy-birthday-poster-Yg27zMJrD9tBN5zQ.png">
+
+    </div>
+
+  </section>
+
+  <!-- About Section -->
+
+  <section class="about" id="about">
+
+    <h2>About Us</h2>
+
+    <p>
+      She Can Foundation is dedicated to creating a world
+      where every woman has equal opportunities to learn,
+      lead, and succeed.
+    </p>
+
+    <div class="cards">
+
+      <div class="card">
+
+        <div class="icon">🎓</div>
+
+        <h3>Education</h3>
+
+        <p>
+          We provide learning opportunities, workshops,
+          and mentorship programs for women.
+        </p>
+
+      </div>
+
+      <div class="card">
+
+        <div class="icon">💡</div>
+
+        <h3>Leadership</h3>
+
+        <p>
+          Encouraging women to become confident leaders
+          and changemakers in society.
+        </p>
+
+      </div>
+
+      <div class="card">
+
+        <div class="icon">🤝</div>
+
+        <h3>Community</h3>
+
+        <p>
+          Building supportive communities where women
+          inspire and uplift one another.
+        </p>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- NGO Gallery Section -->
+
+  <section class="ngo-gallery" id="impact">
+
+    <h2>Our Impact</h2>
+
+    <p>
+      Together we are creating opportunities, spreading smiles,
+      and empowering women through education and community programs.
+    </p>
+
+    <div class="gallery-container">
+
+      <div class="gallery-card">
+
+        <img src="https://images.unsplash.com/photo-1521791136064-7986c2920216?q=80&w=1200&auto=format&fit=crop" alt="Education Program">
+
+        <div class="gallery-content">
+
+          <h3>Education Workshops</h3>
+
+          <p>
+            Conducting skill development and learning sessions for women and girls.
+          </p>
+
+        </div>
+
+      </div>
+
+      <div class="gallery-card">
+
+        <img src="https://images.unsplash.com/photo-1517048676732-d65bc937f952?q=80&w=1200&auto=format&fit=crop" alt="Community Support">
+
+        <div class="gallery-content">
+
+          <h3>Community Support</h3>
+
+          <p>
+            Building strong communities through empowerment programs.
+          </p>
+
+        </div>
+
+      </div>
+
+      <div class="gallery-card">
+
+        <img src="https://images.unsplash.com/photo-1509099836639-18ba1795216d?q=80&w=1200&auto=format&fit=crop" alt="Women Leadership">
+
+        <div class="gallery-content">
+
+          <h3>Women Leadership</h3>
+
+          <p>
+            Encouraging women to lead confidently and inspire others.
+          </p>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+<!-- Founder Message Section -->
+
+<section class="founder-message">
+
+  <div class="founder-container">
+
+    <div class="founder-text">
+
+      <h2>Message From Our Founder</h2>
+
+      <p class="quote">
+        “Together, we can break down barriers and empower women.
+        At She Can Foundation, we believe that if we all do our part,
+        there is no challenge too great to overcome. Join us in our mission
+        to create a world where every woman has the opportunity to thrive and succeed.”
+      </p>
+
+      <h3>REETA MISHRA</h3>
+
+      <span>Founder & President, She Can Foundation</span>
+
+    </div>
+
+
+  </div>
+
+</section>
+  <!-- CTA Section -->
+
+  <section class="cta" id="join">
+
+    <h2>Be a Part of the Change</h2>
+
+    <p>
+      Join us in empowering women and building
+      a stronger future together.
+    </p>
+
+    <div class="cta-buttons">
+
+    <button class="volunteer-main-btn" onclick="openVolunteerForm()">
+  Become a Volunteer
+</button>
+<!-- Volunteer Form Popup -->
+
+<div class="form-popup" id="volunteerForm">
+
+  <div class="form-box">
+
+    <span class="close-btn" onclick="closeVolunteerForm()">
+      ✖
+    </span>
+
+    <h2>Volunteer Registration</h2>
+
+    <form>
+
+      <input type="text" placeholder="Enter Your Name" required>
+
+      <input type="tel" placeholder="Enter Mobile Number" required>
+
+      <input type="email" placeholder="Enter Email Address" required>
+
+      <textarea placeholder="Why do you want to volunteer?" rows="4" required></textarea>
+
+      <button type="submit" class="submit-btn" onclick="submitVolunteerForm()">
+        Submit
+      </button>
+
+    </form>
+
+  </div>
+
+</div>
+ 
+      <button class="donate-btn" onclick="openDonateForm()">
+  Donate Now ❤️
+</button>
+<!-- Donate Form Popup -->
+
+<div class="form-popup" id="donateForm">
+
+  <div class="form-box">
+
+    <span class="close-btn" onclick="closeDonateForm()">
+      ✖
+    </span>
+
+    <h2>Donation Form</h2>
+
+    <form>
+
+      <input type="text" placeholder="Enter Your Name" required>
+
+      <input type="tel" placeholder="Enter Mobile Number" required>
+
+      <textarea placeholder="Enter Your Address" rows="3" required></textarea>
+
+      <!-- Donation Type -->
+
+      <select id="donationType" onchange="showOtherField()" required>
+
+        <option value="">
+          Select Donation Type
+        </option>
+
+        <option value="Clothes">
+          Clothes
+        </option>
+
+        <option value="Food">
+          Food
+        </option>
+
+        <option value="Money">
+          Money
+        </option>
+
+        <option value="Educational Things">
+          Educational Things
+        </option>
+
+        <option value="Other">
+          Other
+        </option>
+
+      </select>
+
+      <!-- Other Donation Field -->
+
+      <input type="text" id="otherField"
+      placeholder="Enter Donation Item"
+      style="display:none;">
+
+      <button type="submit"
+      class="submit-btn"
+      onclick="submitDonateForm()">
+
+        Submit Donation
+
+      </button>
+
+    </form>
+
+  </div>
+
+</div>
+    </div>
+
+  </section>
+
+ <!-- Contact Section -->
+
+<section class="contact-section">
+
+  <h2>Get In Touch</h2>
+
+  <p>
+    We'd love to hear from you. Connect with She Can Foundation.
+  </p>
+
+  <div class="contact-container">
+
+    <!-- Email -->
+
+    <div class="contact-card">
+
+      <div class="contact-icon">📧</div>
+
+      <h3>Email</h3>
+
+      <p>
+        <a href="mailto:president@shecanfoundation.org">
+          president@shecanfoundation.org
+        </a>
+      </p>
+
+    </div>
+
+    <!-- Phone -->
+
+    <div class="contact-card">
+
+      <div class="contact-icon">📞</div>
+
+      <h3>Contact</h3>
+
+      <p>
+        <a href="tel:+918283841830">
+          +91- 8283841830
+        </a>
+      </p>
+
+    </div>
+
+    <!-- Instagram -->
+
+    <div class="contact-card">
+
+      <div class="contact-icon">📸</div>
+
+      <h3>Instagram</h3>
+
+      <p>
+        <a href="https://www.instagram.com/shecanfoundation.ngo?igsh=emFmdTh2ZHZieDdq" target="_blank">
+          @shecanfoundation.ngo
+        </a>
+      </p>
+
+    </div>
+
+  </div>
+
+</section>
+
+</section>
+  <!-- Footer -->
+
+  <footer>
+
+    <h2>She Can Foundation</h2>
+
+    <p>
+      Empowering Women. Transforming Futures.
+    </p>
+
+    <p>
+      © 2026 She Can Foundation | All Rights Reserved
+    </p>
+
+  </footer>
+
+</body>
+<script>
+
+/* Join Form */
+
+function openForm() {
+  document.getElementById("joinForm").style.display = "flex";
+}
+
+function closeForm() {
+  document.getElementById("joinForm").style.display = "none";
+}
+
+function submitForm() {
+
+  alert("Thank you for joining She Can Foundation!");
+
+  document.getElementById("joinForm").style.display = "none";
+}
+
+/* Volunteer Form */
+
+function openVolunteerForm() {
+  document.getElementById("volunteerForm").style.display = "flex";
+}
+
+function closeVolunteerForm() {
+  document.getElementById("volunteerForm").style.display = "none";
+}
+
+function submitVolunteerForm() {
+
+  alert("Thank you for volunteering with She Can Foundation!");
+
+  document.getElementById("volunteerForm").style.display = "none";
+}
+
+/* Donate Form */
+
+function openDonateForm() {
+  document.getElementById("donateForm").style.display = "flex";
+}
+
+function closeDonateForm() {
+  document.getElementById("donateForm").style.display = "none";
+}
+
+function showOtherField() {
+
+  let donationType =
+  document.getElementById("donationType").value;
+
+  let otherField =
+  document.getElementById("otherField");
+
+  if(donationType === "Other") {
+    otherField.style.display = "block";
+  }
+
+  else{
+    otherField.style.display = "none";
+  }
+}
+
+function submitDonateForm() {
+
+  alert("Thank you for your donation and support!");
+
+  document.getElementById("donateForm").style.display = "none";
+}
+
+</script>
+<script>
+
+function openVolunteerForm() {
+  document.getElementById("volunteerForm").style.display = "flex";
+}
+
+function closeVolunteerForm() {
+  document.getElementById("volunteerForm").style.display = "none";
+}
+
+function submitVolunteerForm() {
+
+  alert("Volunteer Registration Submitted Successfully!");
+
+  document.getElementById("volunteerForm").style.display = "none";
+}
+
+</script>
+</html>
